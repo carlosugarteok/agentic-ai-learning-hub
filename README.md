@@ -1,4 +1,4 @@
-# Agentic AI — 10 Essential Concepts
+# Agentic AI — 10 Conceptos Esenciales
 
 **Technical Guides | TG-001**
 
